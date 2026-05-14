@@ -24,7 +24,7 @@ from database_sqlite import (
 )
 
 # --- НАСТРОЙКИ ---
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8681468614:AAFpAKhspNydwv6P_icgH7c1dIwdBBObhDo")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "your bot token")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "1167825979"))
 RESTAURANT_PHONE = os.getenv("RESTAURANT_PHONE", "+375(00) 000 00-00")
 
