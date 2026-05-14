@@ -1,0 +1,20 @@
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: 3.12
+build:
+  requirementsPath: requirements.txt
+run:
+  scriptName: main.py
+env:
+  - name: BOT_TOKEN
+    description: "Токен Telegram бота"
+    required: true
+  - name: ADMIN_ID
+    description: "ID администратора"
+    required: true
+  - name: RESTAURANT_PHONE
+    description: "Телефон ресторана"
+    required: false
+    default: "+375(00) 000 00-00"
